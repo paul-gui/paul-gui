@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hey, I'm Paul 👋
 
-<!--
-**paul-gui/paul-gui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer from Romania.
 
-Here are some ideas to get you started:
+Most of my experience is in web development, both through volunteering and personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I've been part of the development team at [BlooDoChallenge](https://bloodochallenge.com/), where I gained real-world experience working on a live project.
+
+Right now, I'm working on a personal project called [Flowershop Manager](https://github.com/paul-gui/flowershop-manager).
+
+### My main stack:
+- C#
+- ASP.NET Core
+- Vue
+- Angular
+- Tailwind CSS
+- MS SQL Server
+
+### Outside programming, I enjoy:
+- photography
+- traveling
+- spending time in nature
